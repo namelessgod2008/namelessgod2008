@@ -2,8 +2,8 @@ name: GitHub Profile 3D Contrib
 
 on:
   schedule:
-    # 03:00 CST == 19:00 UTC (previous day)
-    - cron: "0 19 * * *"
+    # Every 8 hours: 00:00, 08:00, 16:00 UTC
+    - cron: "0 */8 * * *"
   workflow_dispatch:
 
 permissions:
