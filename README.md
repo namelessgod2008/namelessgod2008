@@ -46,12 +46,33 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><br></td>
-    <td width="50%" valign="top"><br></td>
+    <td width="50%" valign="top">
+      <b>Scripting</b><br><br>
+      <img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+      <img alt="Bash" height="28" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
+      <img alt="Python" height="28" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <b>AI/Agent</b><br><br>
+      <img alt="TypeScript" height="28" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+      <img alt="Skills" height="28" src="https://img.shields.io/badge/Skills-2563EB?style=for-the-badge">
+      <img alt="MCP" height="28" src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white">
+      <img alt="Markdown" height="28" src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><br></td>
-    <td width="50%" valign="top"><br></td>
+    <td width="50%" valign="top">
+      <b>DevOps &amp; Tools</b><br><br>
+      <img alt="Windows" height="28" src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge">
+      <img alt="Linux" height="28" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+      <img alt="Git" height="28" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+      <img alt="Docker" height="28" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <b>Graphics</b><br><br>
+      <img alt="OpenGL" height="28" src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white">
+      <img alt="GLSL" height="28" src="https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge">
+    </td>
   </tr>
 </table>
 
@@ -62,13 +83,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <p align="center"><sub>🧱 Minecraft · Fabric</sub></p>
-  <h3 align="center"><a href="https://github.com/namelessgod2008/AcceleratedRendering-Ported">AcceleratedRendering-Ported</a></h3>
-  <p align="center">加速渲染的 Fabric 移植：优化大量实体或复杂实体的客户端渲染，利用计算着色器并行完成顶点变换。</p>
+  <p align="center"><sub>🎮 Minecraft · Launcher</sub></p>
+  <h3 align="center"><a href="https://github.com/CrimsonSirius/CAML">CAML 我的世界启动器</a></h3>
+  <p align="center">Java 25 + JavaFX 的五模块 Minecraft 启动器，支持多加载器安装、账号登录、整合包与 Linux/Windows 打包。</p>
   <p align="center">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/Fabric-DBB69B?style=flat-square" />
-    <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" />
+    <img src="https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+    <img src="https://img.shields.io/badge/JavaFX-FF6B00?style=flat-square" />
+    <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" />
   </p>
 </td>
 <td width="50%" valign="top">
