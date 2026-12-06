@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "backgroundColor": "#030b1a",
+  "foregroundColor": "#e0f2fe",
+  "strongColor": "#bae6fd",
+  "weakColor": "#7da2bf",
+  "radarColor": "#0ea5e9",
+  "contribColors": ["#17324d", "#0c4a6e", "#0369a1", "#0ea5e9", "#7dd3fc"],
+  "growingAnimation": true,
+  "fileName": "profile-night-blue.svg"
+}
