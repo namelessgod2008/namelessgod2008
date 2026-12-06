@@ -31,21 +31,21 @@
   <tr>
     <td width="50%" valign="middle">
       <img src="./assets/tech/java.png" width="35%" align="left" hspace="6" vspace="4" alt="Java">
-      主力语言 · 跨平台 · 自动内存管理
+      跨平台！自动内存管理！JVM 主力语言
     </td>
     <td width="50%" valign="middle">
       <img src="./assets/tech/cpp.png" width="35%" align="left" hspace="6" vspace="4" alt="C++">
-      静态类型 · 零成本抽象 · RAII
+      静态类型！零成本抽象！RAII 资源管理
     </td>
   </tr>
   <tr>
     <td width="50%" valign="middle">
       <img src="./assets/tech/github.png" width="35%" align="left" hspace="6" vspace="4" alt="GitHub">
-      托管 · 协作 · Actions
+      代码托管！协作开发！Actions 自动化
     </td>
     <td width="50%" valign="middle">
       <img src="./assets/tech/archlinux.png" width="35%" align="left" hspace="6" vspace="4" alt="Arch Linux">
-      滚动更新 · 轻量 · 可定制
+      滚动更新！轻量简洁！高度可定制
     </td>
   </tr>
 </table>
