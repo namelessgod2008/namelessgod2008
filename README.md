@@ -116,7 +116,7 @@
 </td>
 <td width="50%" valign="top">
   <p align="center"><sub>🤖 AI · Agent Skill</sub></p>
-  <h3 align="center"><a href="https://github.com/namelessgod2008/deepseek-search">deepseek-search</a></h3>
+  <h3 align="center"><a href="https://github.com/namelessgod2008/deepseek-search">deepseek-search-fetch</a></h3>
   <p align="center">给 AI Agent 提供可移植联网搜索与网页转 Markdown 能力的 Skill，支持 Python、Node.js 与 curl 客户端。</p>
   <p align="center">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
