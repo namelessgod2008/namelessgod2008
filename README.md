@@ -25,38 +25,29 @@
 
 ## 🛠 Tech Stack / 技术栈
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,java,gradle,git,github,linux,idea" alt="Tech Stack" />
-
-</div>
+### 🔥 Main Stack / 主要技术栈
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <b>Languages</b><br><br>
-      <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-      <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <b>Minecraft</b><br><br>
-      <img alt="Fabric" src="https://img.shields.io/badge/Fabric-DBB69B?style=for-the-badge">
-      <img alt="Carpet" src="https://img.shields.io/badge/Carpet-2563EB?style=for-the-badge">
-    </td>
+    <td width="50%" valign="top"><br></td>
+    <td width="50%" valign="top"><br></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>Tools</b><br><br>
-      <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-      <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-      <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white">
-      <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-    </td>
-    <td width="50%" valign="top">
-      <b>Agent / AI</b><br><br>
-      <img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-2563EB?style=for-the-badge&logo=openai&logoColor=white">
-      <img alt="DeepSeek" src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white">
-    </td>
+    <td width="50%" valign="top"><br></td>
+    <td width="50%" valign="top"><br></td>
+  </tr>
+</table>
+
+### 🧰 Other Stack / 其他技术栈
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><br></td>
+    <td width="50%" valign="top"><br></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><br></td>
+    <td width="50%" valign="top"><br></td>
   </tr>
 </table>
 
