@@ -29,24 +29,16 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="middle">
-      <img src="./assets/tech/java.png" width="35%" align="left" hspace="6" vspace="4" alt="Java">
-      跨平台！自动内存管理！JVM 主力语言
-    </td>
-    <td width="50%" valign="middle">
-      <img src="./assets/tech/cpp.png" width="35%" align="left" hspace="6" vspace="4" alt="C++">
-      静态类型！零成本抽象！RAII 资源管理
-    </td>
+    <td width="18%" align="center" valign="middle"><img alt="Java" width="100%" src="./assets/tech/java.png"></td>
+    <td width="32%" valign="middle"><b>Java</b><br>跨平台！自动内存管理！JVM 主力语言 ☕</td>
+    <td width="18%" align="center" valign="middle"><img alt="C++" width="100%" src="./assets/tech/cpp.png"></td>
+    <td width="32%" valign="middle"><b>C++</b><br>静态类型！零成本抽象！RAII 资源管理 ⚡</td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
-      <img src="./assets/tech/github.png" width="35%" align="left" hspace="6" vspace="4" alt="GitHub">
-      代码托管！协作开发！Actions 自动化
-    </td>
-    <td width="50%" valign="middle">
-      <img src="./assets/tech/archlinux.png" width="35%" align="left" hspace="6" vspace="4" alt="Arch Linux">
-      滚动更新！轻量简洁！高度可定制
-    </td>
+    <td width="18%" align="center" valign="middle"><img alt="GitHub" width="100%" src="./assets/tech/github.png"></td>
+    <td width="32%" valign="middle"><b>GitHub</b><br>代码托管！协作开发！Actions 自动化 🐙</td>
+    <td width="18%" align="center" valign="middle"><img alt="Arch Linux" width="100%" src="./assets/tech/archlinux.png"></td>
+    <td width="32%" valign="middle"><b>Arch Linux</b><br>滚动更新！轻量简洁！高度可定制 🐧</td>
   </tr>
 </table>
 
